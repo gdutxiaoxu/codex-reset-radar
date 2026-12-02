@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T07:39:39.398Z",
+  "generated_at": "2026-12-02T06:28:18.371Z",
   "signals": [
+    {
+      "signal_id": "2127987172976529572",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-02T04:44:12.000Z",
+      "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572"
+      }
+    },
     {
       "signal_id": "2125853628250599730",
       "signal_type": "reset_announcement",

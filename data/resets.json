@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T07:39:39.398Z",
+  "generated_at": "2026-12-02T06:28:18.371Z",
   "events": [
+    {
+      "event_id": "0b94e024-a8a8-436f-a890-548c5ca2ef18",
+      "reset_type": "global",
+      "record_status": "recorded",
+      "occurred_at": "2026-12-02T04:44:12.000Z",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572"
+      }
+    },
     {
       "event_id": "0574ae5e-53e9-47d4-be83-3d61f5f030a4",
       "reset_type": "banked",

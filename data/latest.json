@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2026-12-02T00:00:00.008Z",
+  "generated_at": "2026-12-02T06:28:18.371Z",
   "today": {
     "date_utc": "2026-12-02",
-    "global_reset_recorded": false
+    "global_reset_recorded": true
   },
-  "monitoring_state": "monitoring",
+  "monitoring_state": "reset_recorded_today",
   "last_global_reset": {
-    "event_id": "2140f527-6fd3-4c0e-855d-e4cdc45966ef",
+    "event_id": "0b94e024-a8a8-436f-a890-548c5ca2ef18",
     "reset_type": "global",
     "record_status": "recorded",
-    "occurred_at": "2026-10-28T06:29:38.000Z",
+    "occurred_at": "2026-12-02T04:44:12.000Z",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2115330127886463244"
+      "url": "https://x.com/thsottiaux/status/2127987172976529572"
     }
   },
   "latest_signal": {
-    "signal_id": "2125853628250599730",
+    "signal_id": "2127987172976529572",
     "signal_type": "reset_announcement",
-    "recorded_at": "2026-11-26T07:26:16.000Z",
-    "summary": "Banked reset is online",
+    "recorded_at": "2026-12-02T04:44:12.000Z",
+    "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2125853628250599730"
+      "url": "https://x.com/thsottiaux/status/2127987172976529572"
     }
   },
   "forecast": {
