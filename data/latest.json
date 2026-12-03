@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2026-12-03T00:00:00.002Z",
+  "generated_at": "2026-12-03T07:58:51.038Z",
   "today": {
     "date_utc": "2026-12-03",
-    "global_reset_recorded": false
+    "global_reset_recorded": true
   },
-  "monitoring_state": "monitoring",
+  "monitoring_state": "reset_recorded_today",
   "last_global_reset": {
-    "event_id": "0b94e024-a8a8-436f-a890-548c5ca2ef18",
+    "event_id": "a58bff0e-f5d7-4aee-ace3-0aa6481a555c",
     "reset_type": "global",
     "record_status": "recorded",
-    "occurred_at": "2026-12-02T04:44:12.000Z",
+    "occurred_at": "2026-12-03T07:47:17.000Z",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2127987172976529572"
+      "url": "https://x.com/thsottiaux/status/2128395632465576043"
     }
   },
   "latest_signal": {
-    "signal_id": "2127987172976529572",
+    "signal_id": "2128395632465576043",
     "signal_type": "reset_announcement",
-    "recorded_at": "2026-12-02T04:44:12.000Z",
-    "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+    "recorded_at": "2026-12-03T07:47:17.000Z",
+    "summary": "My dot just confirmed that the reset is done",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2127987172976529572"
+      "url": "https://x.com/thsottiaux/status/2128395632465576043"
     }
   },
   "forecast": {
