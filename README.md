@@ -18,12 +18,12 @@ Codex Reset Radar 持续跟踪 **Codex Global Reset、Banked Reset、公开 Rese
 
 > **GitHub 状态快照：2026-12-03（UTC）**
 
-**公开来源更新暂时延迟，不能据此断定今天没有 Reset。**
+**今天（UTC）已记录新的 Global Reset。**
 
 - **最近一次已记录 Global Reset**：2026-12-03 07:47 UTC
 - **来源**：[Tibo · @thsottiaux](https://x.com/thsottiaux/status/2128395632465576043)
 - **状态**：已记录
-- **当前监控状态**：Updates delayed
+- **当前监控状态**：Reset recorded today
 
 <!-- LIVE_STATUS_END -->
 
