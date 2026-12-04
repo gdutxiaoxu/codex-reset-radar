@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2026-12-03T18:00:00.004Z",
+  "generated_at": "2026-12-04T00:00:00.002Z",
   "today": {
-    "date_utc": "2026-12-03",
-    "global_reset_recorded": true
+    "date_utc": "2026-12-04",
+    "global_reset_recorded": false
   },
-  "monitoring_state": "reset_recorded_today",
+  "monitoring_state": "monitoring",
   "last_global_reset": {
     "event_id": "a58bff0e-f5d7-4aee-ace3-0aa6481a555c",
     "reset_type": "global",
