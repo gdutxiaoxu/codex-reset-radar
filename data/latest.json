@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2026-12-11T00:00:00.003Z",
+  "generated_at": "2026-12-12T04:13:50.711Z",
   "today": {
-    "date_utc": "2026-12-11",
-    "global_reset_recorded": false
+    "date_utc": "2026-12-12",
+    "global_reset_recorded": true
   },
-  "monitoring_state": "monitoring",
+  "monitoring_state": "reset_recorded_today",
   "last_global_reset": {
-    "event_id": "a58bff0e-f5d7-4aee-ace3-0aa6481a555c",
+    "event_id": "8fcb619e-e7fc-4377-b408-64681a3fc0a7",
     "reset_type": "global",
     "record_status": "recorded",
-    "occurred_at": "2026-12-03T07:47:17.000Z",
+    "occurred_at": "2026-12-12T04:09:55.000Z",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043"
+      "url": "https://x.com/thsottiaux/status/2131602423676641488"
     }
   },
   "latest_signal": {
-    "signal_id": "2128395632465576043",
+    "signal_id": "2131602423676641488",
     "signal_type": "reset_announcement",
-    "recorded_at": "2026-12-03T07:47:17.000Z",
-    "summary": "My dot just confirmed that the reset is done",
+    "recorded_at": "2026-12-12T04:09:55.000Z",
+    "summary": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043"
+      "url": "https://x.com/thsottiaux/status/2131602423676641488"
     }
   },
   "forecast": {

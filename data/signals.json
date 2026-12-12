@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:58:51.038Z",
+  "generated_at": "2026-12-12T04:13:50.711Z",
   "signals": [
+    {
+      "signal_id": "2131602423676641488",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-12T04:09:55.000Z",
+      "summary": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488"
+      }
+    },
     {
       "signal_id": "2128395632465576043",
       "signal_type": "reset_announcement",
