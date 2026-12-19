@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:13:50.711Z",
+  "generated_at": "2026-12-19T22:31:07.394Z",
   "signals": [
+    {
+      "signal_id": "2134413765903069224",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-19T22:21:11.000Z",
+      "summary": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2134413765903069224"
+      }
+    },
     {
       "signal_id": "2131602423676641488",
       "signal_type": "reset_announcement",

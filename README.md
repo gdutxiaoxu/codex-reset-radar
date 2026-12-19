@@ -18,12 +18,12 @@ Codex Reset Radar 持续跟踪 **Codex Global Reset、Banked Reset、公开 Rese
 
 > **GitHub 状态快照：2026-12-19（UTC）**
 
-**今天（UTC）暂未记录新的 Global Reset。**
+**今天（UTC）已记录新的 Global Reset。**
 
-- **最近一次已记录 Global Reset**：2026-12-12 04:09 UTC
-- **来源**：[Tibo · @thsottiaux](https://x.com/thsottiaux/status/2131602423676641488)
+- **最近一次已记录 Global Reset**：2026-12-19 22:21 UTC
+- **来源**：[Tibo · @thsottiaux](https://x.com/thsottiaux/status/2134413765903069224)
 - **状态**：已记录
-- **当前监控状态**：Monitoring
+- **当前监控状态**：Reset recorded today
 
 <!-- LIVE_STATUS_END -->
 
@@ -54,11 +54,11 @@ Codex Reset Radar 持续跟踪 **Codex Global Reset、Banked Reset、公开 Rese
 
 | 日期 | 类型 | 状态 | 摘要 |
 | --- | --- | --- | --- |
+| 2026-12-19 | Reset Announcement | 已记录 | [Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq](https://x.com/thsottiaux/status/2134413765903069224) |
 | 2026-12-12 | Reset Announcement | 已记录 | [Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj](https://x.com/thsottiaux/status/2131602423676641488) |
 | 2026-12-03 | Reset Announcement | 已记录 | [My dot just confirmed that the reset is done](https://x.com/thsottiaux/status/2128395632465576043) |
 | 2026-12-02 | Reset Announcement | 已记录 | [Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ](https://x.com/thsottiaux/status/2127987172976529572) |
 | 2026-11-26 | Reset Announcement | 已记录 | [Banked reset is online](https://x.com/thsottiaux/status/2125853628250599730) |
-| 2026-11-24 | Reset Announcement | 已记录 | [To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!](https://x.com/thsottiaux/status/2125299248782778588) |
 
 <!-- LATEST_SIGNALS_END -->
 
