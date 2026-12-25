@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:31:07.394Z",
+  "generated_at": "2026-12-25T23:01:36.813Z",
   "signals": [
+    {
+      "signal_id": "2136595292728484104",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-25T22:49:48.000Z",
+      "summary": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2136595292728484104"
+      }
+    },
     {
       "signal_id": "2134413765903069224",
       "signal_type": "reset_announcement",
