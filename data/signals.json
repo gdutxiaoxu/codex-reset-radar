@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:01:36.813Z",
+  "generated_at": "2026-12-27T01:31:52.725Z",
   "signals": [
+    {
+      "signal_id": "2136995593327456383",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-27T01:20:27.000Z",
+      "summary": "@YvonneL_YL Was stuck, got through",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2136995593327456383"
+      }
+    },
     {
       "signal_id": "2136595292728484104",
       "signal_type": "reset_announcement",
