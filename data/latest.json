@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2026-12-28T00:00:00.001Z",
+  "generated_at": "2026-12-28T00:15:48.313Z",
   "today": {
     "date_utc": "2026-12-28",
-    "global_reset_recorded": false
+    "global_reset_recorded": true
   },
-  "monitoring_state": "monitoring",
+  "monitoring_state": "reset_recorded_today",
   "last_global_reset": {
-    "event_id": "99a4fa58-220c-4c22-8128-bb1cd9cb8295",
+    "event_id": "008ba865-0ade-4fd8-928a-ab9a5ef39ddb",
     "reset_type": "global",
     "record_status": "recorded",
-    "occurred_at": "2026-12-27T01:20:27.000Z",
+    "occurred_at": "2026-12-28T00:04:56.000Z",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2136995593327456383"
+      "url": "https://x.com/thsottiaux/status/2137338978378641753"
     }
   },
   "latest_signal": {
-    "signal_id": "2136995593327456383",
+    "signal_id": "2137338978378641753",
     "signal_type": "reset_announcement",
-    "recorded_at": "2026-12-27T01:20:27.000Z",
-    "summary": "@YvonneL_YL Was stuck, got through",
+    "recorded_at": "2026-12-28T00:04:56.000Z",
+    "summary": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2136995593327456383"
+      "url": "https://x.com/thsottiaux/status/2137338978378641753"
     }
   },
   "forecast": {

@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T01:31:52.725Z",
+  "generated_at": "2026-12-28T00:15:48.313Z",
   "signals": [
+    {
+      "signal_id": "2137338978378641753",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-28T00:04:56.000Z",
+      "summary": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2137338978378641753"
+      }
+    },
     {
       "signal_id": "2136995593327456383",
       "signal_type": "reset_announcement",
