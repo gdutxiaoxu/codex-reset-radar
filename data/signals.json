@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:46:02.824Z",
+  "generated_at": "2026-12-30T01:38:33.920Z",
   "signals": [
+    {
+      "signal_id": "2138086935554113935",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2026-12-30T01:37:03.000Z",
+      "summary": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2138086935554113935"
+      }
+    },
     {
       "signal_id": "2137685978311720999",
       "signal_type": "reset_announcement",
