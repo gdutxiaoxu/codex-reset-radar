@@ -18,12 +18,12 @@ Codex Reset Radar 持续跟踪 **Codex Global Reset、Banked Reset、公开 Rese
 
 > **GitHub 状态快照：2027-01-01（UTC）**
 
-**今天（UTC）暂未记录新的 Global Reset。**
+**今天（UTC）已记录新的 Global Reset。**
 
-- **最近一次已记录 Global Reset**：2026-12-30 01:37 UTC
-- **来源**：[Tibo · @thsottiaux](https://x.com/thsottiaux/status/2138086935554113935)
+- **最近一次已记录 Global Reset**：2027-01-01 01:10 UTC
+- **来源**：[Tibo · @thsottiaux](https://x.com/thsottiaux/status/2138805081932001443)
 - **状态**：已记录
-- **当前监控状态**：Monitoring
+- **当前监控状态**：Reset recorded today
 
 <!-- LIVE_STATUS_END -->
 
@@ -54,11 +54,11 @@ Codex Reset Radar 持续跟踪 **Codex Global Reset、Banked Reset、公开 Rese
 
 | 日期 | 类型 | 状态 | 摘要 |
 | --- | --- | --- | --- |
+| 2027-01-01 | Reset Announcement | 已记录 | [Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7](https://x.com/thsottiaux/status/2138805081932001443) |
 | 2026-12-30 | Reset Announcement | 已记录 | [OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw](https://x.com/thsottiaux/status/2138086935554113935) |
 | 2026-12-29 | Reset Announcement | 已记录 | [Codex usage limits have been reset. Check your limits.](https://x.com/thsottiaux/status/2137685978311720999) |
 | 2026-12-28 | Reset Announcement | 已记录 | [At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.](https://x.com/thsottiaux/status/2137338978378641753) |
 | 2026-12-27 | Reset Announcement | 已记录 | [@YvonneL\_YL Was stuck, got through](https://x.com/thsottiaux/status/2136995593327456383) |
-| 2026-12-25 | Reset Announcement | 已记录 | [Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD](https://x.com/thsottiaux/status/2136595292728484104) |
 
 <!-- LATEST_SIGNALS_END -->
 

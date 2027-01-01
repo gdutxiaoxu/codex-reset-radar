@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "product": "codex",
-  "generated_at": "2027-01-01T00:00:00.000Z",
+  "generated_at": "2027-01-01T01:14:36.871Z",
   "today": {
     "date_utc": "2027-01-01",
-    "global_reset_recorded": false
+    "global_reset_recorded": true
   },
-  "monitoring_state": "monitoring",
+  "monitoring_state": "reset_recorded_today",
   "last_global_reset": {
-    "event_id": "3069a8e6-e145-4a17-8a2f-ce42e11a6918",
+    "event_id": "87f86a35-19e1-4ed7-a17c-c56c984003d5",
     "reset_type": "global",
     "record_status": "recorded",
-    "occurred_at": "2026-12-30T01:37:03.000Z",
+    "occurred_at": "2027-01-01T01:10:43.000Z",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2138086935554113935"
+      "url": "https://x.com/thsottiaux/status/2138805081932001443"
     }
   },
   "latest_signal": {
-    "signal_id": "2138086935554113935",
+    "signal_id": "2138805081932001443",
     "signal_type": "reset_announcement",
-    "recorded_at": "2026-12-30T01:37:03.000Z",
-    "summary": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+    "recorded_at": "2027-01-01T01:10:43.000Z",
+    "summary": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
     "source": {
       "label": "Tibo · @thsottiaux",
-      "url": "https://x.com/thsottiaux/status/2138086935554113935"
+      "url": "https://x.com/thsottiaux/status/2138805081932001443"
     }
   },
   "forecast": {

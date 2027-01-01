@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:38:33.920Z",
+  "generated_at": "2027-01-01T01:14:36.871Z",
   "signals": [
+    {
+      "signal_id": "2138805081932001443",
+      "signal_type": "reset_announcement",
+      "recorded_at": "2027-01-01T01:10:43.000Z",
+      "summary": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+      "source": {
+        "label": "Tibo · @thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443"
+      }
+    },
     {
       "signal_id": "2138086935554113935",
       "signal_type": "reset_announcement",
